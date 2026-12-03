@@ -30,6 +30,7 @@ const List = {
   const start = performance.now();
   const hide = () => {
     loader.classList.add('hide');
+    document.dispatchEvent(new Event('loader:done'));
     document.body.style.overflow = '';
     setTimeout(() => loader.remove(), 700);
     try { sessionStorage.setItem('seen', '1'); } catch (e) {}
@@ -39,3 +40,29 @@ const List = {
   document.readyState === 'complete' ? done() : window.addEventListener('load', done);
   setTimeout(hide, 6000);                                   // safety net
 })();
+
+// ===== "What are you powering?" (asked once, remembered) =====
+const PROFILES = { home: 'My home', villa: 'Villa or farm', business: 'Shop or business', offgrid: 'Off-grid site' };
+const Profile = {
+  get() { try { return localStorage.getItem('profile'); } catch (e) { return null; } },
+  set(v) { try { v ? localStorage.setItem('profile', v) : localStorage.removeItem('profile'); } catch (e) {} }
+};
+function askProfile() {
+  const m = document.createElement('div');
+  m.className = 'profile-modal';
+  m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-labelledby', 'pf-t');
+  m.innerHTML = `<div class="pf-box"><h2 id="pf-t">What are you powering?</h2><p>We will show the systems that fit you first. You can change this any time.</p>
+  <div class="pf-opts">${Object.entries(PROFILES).map(([k, v]) => `<button type="button" data-p="${k}">${v}</button>`).join('')}</div>
+  <button class="link-btn" type="button" data-p="">Skip for now</button></div>`;
+  document.body.appendChild(m);
+  m.querySelector('button').focus();
+  m.addEventListener('click', e => {
+    const b = e.target.closest('[data-p]'); if (!b) return;
+    if (b.dataset.p) { Profile.set(b.dataset.p); location.href = 'systems.html'; }
+    try { sessionStorage.setItem('pfAsked', '1'); } catch (e) {}
+    m.remove();
+  });
+}
+if (document.body.querySelector('.hero') && !Profile.get() && !sessionStorage.getItem('pfAsked')) {
+  document.addEventListener('loader:done', () => setTimeout(askProfile, 500), { once: true });
+}
