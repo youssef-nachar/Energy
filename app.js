@@ -1,5 +1,5 @@
 // ===== Site settings: fill these in before launch =====
-const SITE = { whatsapp: '', phone: '', address: 'Lebanon' }; // whatsapp: digits only, with country code (e.g. 96171123456)
+const SITE = { whatsapp: '96176328113', phone: '', address: 'Lebanon' }; // whatsapp: digits only, with country code (e.g. 96171123456)
 const wa = t => SITE.whatsapp ? `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(t)}` : '';
 const tgt = SITE.whatsapp ? ' target="_blank" rel="noopener"' : '';
 
