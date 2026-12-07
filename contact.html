@@ -3,129 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Contact AlZohbie for quotes, support and shop visits.">
-<meta name="theme-color" content="#0A1F3C">
-<meta property="og:title" content="Contact | AlZohbie"><meta property="og:description" content="Contact AlZohbie for quotes, support and shop visits."><meta property="og:type" content="website">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"AlZohbie Solar & Electrical","telephone":"+96170328113","email":"info@alzohbie.com","areaServed":"Lebanon","description":"Solar energy, electrical supplies and security equipment"}</script>
 <title>Contact | AlZohbie</title>
-<style>
-#loader{text-align:center;position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4rem;background:radial-gradient(circle at 50% 62%,#1C4E80 0,#0A1F3C 62%);color:#fff;font-family:Sora,system-ui,sans-serif;transition:opacity .6s,visibility .6s;animation:ldFail .01s 6s forwards}
-#loader.hide{opacity:0;visibility:hidden}
-@keyframes ldFail{to{opacity:0;visibility:hidden}}
-#loader .ld-sun{position:relative;width:150px;height:150px;display:grid;place-items:center}
-#loader .ld-sun::before{content:"";position:absolute;inset:-30px;border-radius:50%;background:radial-gradient(circle,rgba(255,200,61,.55),rgba(242,107,29,.18) 55%,transparent 70%);animation:ldPulse 2s ease-in-out infinite}
-#loader .ld-sun::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px dashed rgba(255,200,61,.55);animation:ldSpin 9s linear infinite}
-#loader img{position:relative;width:110px;height:110px;animation:ldRise 1s ease-out both}
-#loader b{font-size:1.6rem;font-weight:800;letter-spacing:.3px}
-#loader b i{font-style:normal;color:#FFC83D}
-#loader small{display:block;text-align:center;color:#BCD0EA;font-size:.8rem;margin-top:.2rem;letter-spacing:1px}
-#loader .ld-bar{width:200px;height:5px;border-radius:5px;background:rgba(255,255,255,.15);overflow:hidden}
-#loader .ld-bar i{display:block;height:100%;width:0;border-radius:5px;background:linear-gradient(90deg,#FFC83D,#F26B1D);animation:ldBar 1.8s ease-out forwards}
-@keyframes ldBar{to{width:100%}}
-@keyframes ldPulse{50%{transform:scale(1.15);opacity:.8}}
-@keyframes ldSpin{to{transform:rotate(360deg)}}
-@keyframes ldRise{from{opacity:0;transform:translateY(24px) scale(.9)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){#loader *,#loader::after{animation:none!important}#loader .ld-bar i{width:100%}}
-</style>
-
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.svg">
 <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{sessionStorage.getItem("azSeen")&&document.documentElement.classList.add("seen")}catch(e){}</script>
 </head>
 <body>
-<div id="loader" role="status" aria-live="polite" aria-label="Loading">
-<div class="ld-sun"><img src="assets/logo.svg" alt=""></div>
-<div><b>Al<i>Zohbie</i></b><small>POWERING LEBANON WITH THE SUN</small></div>
-<div class="ld-bar"><i></i></div>
-</div>
-
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<defs>
-<linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A6BB0"/><stop offset="1" stop-color="#0A1F3C"/></linearGradient>
-<linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC83D"/><stop offset="1" stop-color="#F26B1D"/></linearGradient>
-<symbol id="i-panel" viewBox="0 0 100 100"><path d="M10 82 22 28h66L78 82z" fill="url(#gb)" stroke="#0A1F3C" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 55h68M50 28v54M33 28l-8 54M67 28l8 54" stroke="#9BC0EA" stroke-width="1.6"/><rect x="44" y="82" width="12" height="8" fill="#0A1F3C"/></symbol>
-<symbol id="i-inverter" viewBox="0 0 100 100"><rect x="18" y="14" width="64" height="72" rx="9" fill="#fff" stroke="#0A1F3C" stroke-width="3"/><rect x="28" y="24" width="44" height="20" rx="3" fill="#0A1F3C"/><path d="M34 34h8l4-6 5 12 4-6h7" fill="none" stroke="#FFC83D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="60" r="4" fill="#F26B1D"/><circle cx="46" cy="60" r="4" fill="#FFB020"/><circle cx="60" cy="60" r="4" fill="#2A6BB0"/><path d="M30 74h40" stroke="#0A1F3C" stroke-width="3" stroke-linecap="round"/></symbol>
-<symbol id="i-battery" viewBox="0 0 100 100"><rect x="14" y="26" width="72" height="52" rx="8" fill="url(#gb)" stroke="#0A1F3C" stroke-width="3"/><rect x="28" y="17" width="12" height="9" fill="#0A1F3C"/><rect x="60" y="17" width="12" height="9" fill="#0A1F3C"/><path d="M53 36 40 56h9l-3 14 14-22h-9z" fill="url(#ga)"/></symbol>
-<symbol id="i-controller" viewBox="0 0 100 100"><rect x="16" y="18" width="68" height="64" rx="8" fill="#fff" stroke="#0A1F3C" stroke-width="3"/><rect x="26" y="28" width="48" height="22" rx="3" fill="#0A1F3C"/><text x="50" y="45" font-size="14" font-weight="800" text-anchor="middle" fill="#FFC83D" font-family="sans-serif">MPPT</text><rect x="26" y="60" width="14" height="12" rx="2" fill="#2A6BB0"/><rect x="43" y="60" width="14" height="12" rx="2" fill="#F26B1D"/><rect x="60" y="60" width="14" height="12" rx="2" fill="#FFB020"/></symbol>
-<symbol id="i-cable" viewBox="0 0 100 100"><path d="M14 70c18 0 12-40 30-40s14 40 32 40" fill="none" stroke="#0A1F3C" stroke-width="7" stroke-linecap="round"/><path d="M14 70c18 0 12-40 30-40s14 40 32 40" fill="none" stroke="#F26B1D" stroke-width="3.5" stroke-linecap="round"/><rect x="6" y="62" width="14" height="16" rx="3" fill="#0A1F3C"/><rect x="80" y="62" width="14" height="16" rx="3" fill="#0A1F3C"/></symbol>
-<symbol id="i-mount" viewBox="0 0 100 100"><path d="M8 78 90 62" stroke="#0A1F3C" stroke-width="5" stroke-linecap="round"/><path d="M14 56 94 44M18 36 88 28" stroke="#6E8199" stroke-width="5" stroke-linecap="round"/><path d="M28 72v-30M60 66V40" stroke="#0A1F3C" stroke-width="4"/><circle cx="28" cy="42" r="4" fill="#F26B1D"/><circle cx="60" cy="40" r="4" fill="#F26B1D"/></symbol>
-<symbol id="i-breaker" viewBox="0 0 100 100"><rect x="28" y="12" width="44" height="76" rx="6" fill="#fff" stroke="#0A1F3C" stroke-width="3"/><rect x="38" y="26" width="24" height="30" rx="4" fill="#0A1F3C"/><rect x="42" y="30" width="16" height="12" rx="2" fill="#F26B1D"/><circle cx="40" cy="74" r="3" fill="#0A1F3C"/><circle cx="60" cy="74" r="3" fill="#0A1F3C"/></symbol>
-<symbol id="i-box" viewBox="0 0 100 100"><rect x="14" y="16" width="72" height="68" rx="6" fill="#E6EDF6" stroke="#0A1F3C" stroke-width="3"/><rect x="24" y="26" width="52" height="48" rx="3" fill="#fff" stroke="#6E8199" stroke-width="2"/><rect x="32" y="34" width="8" height="14" fill="#0A1F3C"/><rect x="46" y="34" width="8" height="14" fill="#0A1F3C"/><rect x="60" y="34" width="8" height="14" fill="#0A1F3C"/><path d="M30 60h40" stroke="#F26B1D" stroke-width="4" stroke-linecap="round"/></symbol>
-<symbol id="i-meter" viewBox="0 0 100 100"><rect x="22" y="10" width="56" height="80" rx="10" fill="#FFB020" stroke="#0A1F3C" stroke-width="3"/><rect x="30" y="18" width="40" height="22" rx="3" fill="#0A1F3C"/><text x="50" y="35" font-size="13" font-weight="800" text-anchor="middle" fill="#9FE3B0" font-family="monospace">220.4</text><circle cx="50" cy="62" r="13" fill="#fff" stroke="#0A1F3C" stroke-width="3"/><path d="M50 62 58 55" stroke="#F26B1D" stroke-width="3" stroke-linecap="round"/></symbol>
-<symbol id="i-tools" viewBox="0 0 100 100"><path d="M22 84 52 42M40 90 66 52" stroke="#0A1F3C" stroke-width="7" stroke-linecap="round"/><path d="M52 42c-6-14 4-26 20-26l-8 10 4 8 10 0-6 12c-10 4-20 0-20-4z" fill="#F26B1D" stroke="#0A1F3C" stroke-width="2.5" stroke-linejoin="round"/></symbol>
-<symbol id="i-earth" viewBox="0 0 100 100"><path d="M50 8v70" stroke="#6E8199" stroke-width="8" stroke-linecap="round"/><path d="m50 88-6-12h12z" fill="#6E8199"/><rect x="40" y="18" width="20" height="12" rx="2" fill="#F26B1D" stroke="#0A1F3C" stroke-width="2.5"/><path d="M60 24h22M82 24v22" stroke="#0A1F3C" stroke-width="3.5" stroke-linecap="round" fill="none"/></symbol>
-<symbol id="i-camera" viewBox="0 0 100 100"><path d="M10 28h56l14 10v18L66 66H10z" fill="#fff" stroke="#0A1F3C" stroke-width="3" stroke-linejoin="round"/><circle cx="40" cy="47" r="14" fill="#0A1F3C"/><circle cx="40" cy="47" r="7" fill="#2A6BB0"/><circle cx="36" cy="43" r="2.5" fill="#fff"/><path d="M40 66v16M28 82h24" stroke="#0A1F3C" stroke-width="4" stroke-linecap="round"/></symbol>
-<symbol id="i-nvr" viewBox="0 0 100 100"><rect x="10" y="34" width="80" height="34" rx="6" fill="#0A1F3C"/><rect x="18" y="44" width="34" height="6" rx="2" fill="#2A6BB0"/><rect x="18" y="55" width="22" height="4" rx="2" fill="#6E8199"/><circle cx="72" cy="51" r="5" fill="#FFC83D"/><circle cx="82" cy="51" r="2.5" fill="#F26B1D"/></symbol>
-<symbol id="i-flood" viewBox="0 0 100 100"><path d="M20 14h60l-8 8H28z" fill="#0A1F3C"/><rect x="26" y="22" width="48" height="30" rx="5" fill="#fff" stroke="#0A1F3C" stroke-width="3"/><path d="M34 32h32M34 42h32" stroke="#FFC83D" stroke-width="4" stroke-linecap="round"/><path d="M22 66 14 80M50 62v20M78 66l8 14" stroke="#FFB020" stroke-width="4" stroke-linecap="round"/></symbol>
-<symbol id="i-alarm" viewBox="0 0 100 100"><path d="M50 10 18 22v26c0 20 14 34 32 42 18-8 32-22 32-42V22z" fill="url(#gb)" stroke="#0A1F3C" stroke-width="3" stroke-linejoin="round"/><path d="m36 50 10 10 18-20" fill="none" stroke="#FFC83D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-<symbol id="i-lock" viewBox="0 0 100 100"><rect x="24" y="12" width="52" height="76" rx="9" fill="#fff" stroke="#0A1F3C" stroke-width="3"/><g fill="#0A1F3C"><circle cx="38" cy="36" r="4"/><circle cx="50" cy="36" r="4"/><circle cx="62" cy="36" r="4"/><circle cx="38" cy="48" r="4"/><circle cx="50" cy="48" r="4"/><circle cx="62" cy="48" r="4"/></g><circle cx="50" cy="70" r="7" fill="#F26B1D"/></symbol>
-<symbol id="i-streetlight" viewBox="0 0 100 100"><path d="M40 90V30c0-10 8-16 22-16h18" fill="none" stroke="#0A1F3C" stroke-width="5" stroke-linecap="round"/><rect x="66" y="12" width="26" height="9" rx="4" fill="#FFC83D" stroke="#0A1F3C" stroke-width="2.5"/><path d="M30 46 52 38 56 56 34 62z" fill="url(#gb)" stroke="#0A1F3C" stroke-width="2"/></symbol>
-</defs></svg>
-
-<header class="site"><div class="wrap">
-<a class="brand" href="index.html" aria-label="AlZohbie Solar - home"><img src="assets/logo.svg" alt=""><span><b>Al<i>Zohbie</i></b><small>SOLAR &amp; ELECTRICAL</small></span></a>
-<nav aria-label="Main"><ul class="navlist" id="navlist"><li><a href="index.html">Home</a></li><li><a href="systems.html">Systems</a></li><li><a href="collection.html">Collection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" class="active" aria-current="page">Contact</a></li></ul></nav>
-<button id="menu-icon" aria-label="Toggle menu" aria-controls="navlist" aria-expanded="false"><i class="bx bx-menu"></i></button>
-</div></header>
-<main>
-
-<section class="banner"><div class="wrap">
-<div class="crumbs"><a href="index.html">Home</a> / Contact</div>
-<h1>Contact us</h1>
-<p>Ask a question, request a quote or book a site visit. We usually reply within one working day.</p>
-</div></section>
-
-<section><div class="wrap contact-grid">
-<div>
-<div class="info-list">
-<div class="info-item"><div class="ico"><i class="bx bx-phone"></i></div><div><h3>Phone</h3><a href="tel:+96170328113">+961 70 328 113</a></div></div>
-<div class="info-item"><div class="ico"><i class="bx bxl-whatsapp"></i></div><div><h3>WhatsApp</h3><a href="https://wa.me/96170328113">+961 70 328 113</a></div></div>
-<div class="info-item"><div class="ico"><i class="bx bx-envelope"></i></div><div><h3>Email</h3><a href="mailto:info@alzohbie.com">info@alzohbie.com</a></div></div>
-<div class="info-item"><div class="ico"><i class="bx bx-map-pin"></i></div><div><h3>Visit the shop</h3><p>Your shop address, Lebanon</p></div></div>
-<div class="info-item"><div class="ico"><i class="bx bx-time"></i></div><div style="flex:1"><h3>Opening hours</h3>
-<table class="hours"><tr><td>Monday - Friday</td><td>8:30 - 18:00</td></tr><tr><td>Saturday</td><td>9:00 - 15:00</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table></div></div>
-</div>
-<div class="map"><div><i class="bx bx-map-alt"></i><br>Map goes here</div></div>
-</div>
-
-<form class="form" id="contact-form" novalidate>
-<h2>Send us a message</h2>
-<p>Fields marked * are required.</p>
-<div class="row">
-<div class="field"><label for="name">Full name *</label><input id="name" required autocomplete="name"></div>
-<div class="field"><label for="phone">Phone *</label><input id="phone" type="tel" required autocomplete="tel"></div>
-</div>
-<div class="row">
-<div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"></div>
-<div class="field"><label for="city">Town / address</label><input id="city" autocomplete="address-level2"></div>
-</div>
-<div class="field"><label for="topic">I am interested in</label>
-<select id="topic"><option>Solar energy</option><option>Electrical tools</option><option>Security</option><option>A complete solar kit</option><option>Other</option></select></div>
-<div class="field"><label for="message">Message *</label><textarea id="message" required placeholder="Tell us what you need, e.g. monthly generator cost, roof size, products"></textarea></div>
-<button class="btn btn-sun" type="submit">Send message</button>
-<div class="ok" id="ok" role="status">Your email app is opening with the message ready to send. If nothing opens, write to info@alzohbie.com.</div>
+<div id="loader"><div class="ld-inner"><div class="ld-logo"><img src="logo.svg" alt=""></div><h2>Al<span>Zohbie</span></h2><p>Solar &amp; Electrical</p><div class="ld-bar"><i></i></div><small id="ldPct">0%</small></div></div>
+<section class="phero"><h1>Contact us</h1><p>Message us on WhatsApp. Tell us what you need and we will reply with the right products and a quote.</p></section>
+<section><div class="wrap cgrid">
+<div class="info reveal" id="info"></div>
+<form id="cform" class="reveal">
+<input name="name" placeholder="Your name" required>
+<input name="phone" type="tel" placeholder="Phone number">
+<select name="topic"><option>Solar energy</option><option>Electrical tools</option><option>Security</option><option>Something else</option></select>
+<textarea name="message" placeholder="How can we help?" required></textarea>
+<button class="btn" type="submit"><i class='bx bxl-whatsapp'></i> Send on WhatsApp</button>
+<p class="status" id="status"></p>
 </form>
 </div></section>
-
-</main>
-<footer class="site"><div class="wrap">
-<div class="cols">
-<div><a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span><b>Al<i>Zohbie</i></b></span></a>
-<p>Solar energy, electrical supplies and security equipment for homes, farms and businesses across Lebanon.</p></div>
-<div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="systems.html">Systems</a></li><li><a href="collection.html">Collection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-<div><h4>Collection</h4><ul><li><a href="systems.html">Complete systems</a></li><li><a href="collection.html#solar">Solar energy</a></li><li><a href="collection.html#electrical">Electrical tools</a></li><li><a href="collection.html#security">Security</a></li><li><a href="collection.html#kits">Ready-made kits</a></li></ul></div>
-<div><h4>Contact</h4><ul><li>+961 70 328 113</li><li><a href="mailto:info@alzohbie.com">info@alzohbie.com</a></li><li>Your shop address, Lebanon</li></ul></div>
-</div>
-<div class="copy">&copy; 2026 AlZohbie Solar &amp; Electrical. All rights reserved.</div>
-</div></footer>
-<a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="bx bxl-whatsapp"></i></a>
-
-<script src="main.js"></script>
-
-
-
-
-<script src="contact.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

@@ -1,18 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AlZohbie Solar logo">
-  <defs>
-    <linearGradient id="sg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFC83D"/>
-      <stop offset="1" stop-color="#F26B1D"/>
-    </linearGradient>
-    <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2A6BB0"/>
-      <stop offset="1" stop-color="#0A1F3C"/>
-    </linearGradient>
-  </defs>
-  <g stroke="url(#sg)" stroke-width="3" stroke-linecap="round">
-    <path d="M32 3v7M10 12l5 5M54 12l-5 5M3 30h7M54 30h7"/>
-  </g>
-  <circle cx="32" cy="27" r="12" fill="url(#sg)"/>
-  <path d="M6 58 14 40h36l8 18z" fill="url(#pg)" stroke="#FFC83D" stroke-width="1.6" stroke-linejoin="round"/>
-  <path d="M10 49h44M32 40v18M21 40l-4 18M43 40l4 18" stroke="#FFC83D" stroke-width="1.2" opacity=".85"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd54a"/><stop offset="1" stop-color="#ff7a18"/></linearGradient></defs><g stroke="url(#g)" stroke-width="3" stroke-linecap="round"><path d="M24 2v6M24 40v6M2 24h6M40 24h6M8.5 8.5l4.2 4.2M35.3 35.3l4.2 4.2M39.5 8.5l-4.2 4.2M12.7 35.3l-4.2 4.2"/></g><circle cx="24" cy="24" r="13" fill="url(#g)"/><path d="M26.5 13.5L17.5 26h6.2l-1.8 8.5L31 22h-6.2z" fill="#0c2340"/></svg>
